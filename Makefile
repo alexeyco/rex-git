@@ -10,5 +10,5 @@ check: ## Check Lua 5.1 syntax.
 	$(DOCKER_RUN) 'luac -p lua/rex_git.lua tests/test_rex_git.lua'
 
 .PHONY: test
-test: ## Test module loading with Lua 5.1.
+test: ## Run action scenarios with Lua 5.1.
 	$(DOCKER_RUN) 'lua tests/test_rex_git.lua'
