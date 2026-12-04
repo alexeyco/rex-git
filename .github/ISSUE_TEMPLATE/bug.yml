@@ -1,0 +1,18 @@
+name: Bug report
+description: Report a problem with rex-git.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Include the expected behavior, actual behavior, and relevant errors.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Rex and operating system versions.
+    validations:
+      required: true
