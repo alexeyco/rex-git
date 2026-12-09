@@ -1,6 +1,6 @@
 # rex-git
 
-A [Rex](https://www.superlogical.com/rex) plugin that opens [lazygit](https://github.com/jesseduffield/lazygit) in a tab for the focused terminal's Git working tree.
+A [Rex](https://www.superlogical.com/rex) plugin that opens [lazygit](https://github.com/jesseduffield/lazygit) in a tab or an overlay for the focused terminal's Git working tree.
 
 Install Git and lazygit on the Rex server before using the plugin.
 
@@ -38,6 +38,16 @@ To try a local checkout before publishing it, add `path` to the plugin entry and
 Reload the Rex configuration after changing the checkout. Amber does not install or update plugins configured with a local path.
 
 Press `cmd+shift+k` in a terminal inside a Git working tree to open lazygit in a new tab. Press `q` to exit lazygit and close the tab; Rex then selects the original tab if the tab order has not changed. Set `opts.key` to use a different Rex key binding.
+
+## Overlay
+
+By default lazygit opens in a new tab. Set `opts.overlay` to open it in an overlay instead: a floating pane shown in front of the original tab, centered and covering 80% of the tab's width and height.
+
+```lua
+{ "alexeyco/rex-git", main = "rex_git", opts = { key = "cmd+shift+k", overlay = true } },
+```
+
+The overlay takes focus. Press `q` to exit lazygit; the overlay closes and focus returns to the original terminal.
 
 ## Documentation
 
