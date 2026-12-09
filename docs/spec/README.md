@@ -4,7 +4,7 @@ These specifications describe the user-visible behavior of `rex-git`. Each requi
 
 ## Capabilities
 
-- [lazygit tab](01-lazygit.md)
+- [lazygit tab and overlay](01-lazygit.md)
 
 ## Out of scope
 
